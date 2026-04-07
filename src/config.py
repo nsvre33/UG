@@ -24,9 +24,11 @@ class Config:
     MAX_DENSITY_RATIO = 1.0    # Максимальное отношение плотности к kj
     SPEED_CONSISTENCY_TOL = 5.0  # Допуск проверки согласованности скорости (км/ч)
     
-    # API параметры
-    API_BASE_URL = "https://api.ecity.ekburg.ru/api/v1/transport"
-    API_TIMEOUT_SEC = 10
+    # API параметры (ЕКТЦ Екатеринбург)
+    API_BASE_URL = "https://xn--80axnakf7a.xn--80acgfbsl1azdqr.xn--p1ai/php/apiRequest.php"
+    API_TIMEOUT_SEC = 30
+    API_CONTENT_TYPE = 26
+    API_REGION_ID = 66002
 
 
 class VehicleType(IntEnum):

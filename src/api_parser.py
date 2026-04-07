@@ -262,6 +262,7 @@ class PublicTransportAPIParser:
         
         rtypes = ['А', 'Тб', 'Тм']
         routes = ['01', '05', '13', '24', '32', '40', '57', '61', '77', '88']
+        route_ids = [1, 5, 11, 90, 117, 134, 152, 180, 185, 189]
         
         for i in range(num_vehicles):
             # Случайное смещение от центра (в пределах ~5 км)
@@ -283,7 +284,9 @@ class PublicTransportAPIParser:
                 speed=speed,
                 timestamp=time.time(),
                 rtype=random.choice(rtypes),
-                route=random.choice(routes)
+                route=random.choice(routes),
+                rid=random.choice(route_ids),
+                srid=random.randint(1, 500)
             )
             
             if obs.is_public:
